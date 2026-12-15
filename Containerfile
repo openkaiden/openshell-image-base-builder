@@ -15,7 +15,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 
-FROM registry.access.redhat.com/ubi10@sha256:454c3b22fd9dc97859df5a6bce662da1af5e3cf18313ef034190de3759392add AS builder
+FROM registry.access.redhat.com/ubi10@sha256:dd6d48c8ee2c9f29f76f8b00edbd936a8993980a0804140a9cb5a1a90533b992 AS builder
 # curl to install claude and also run commands inside the sandbox
 # tar is required by OpenShell
 ARG PACKAGES="curl tar"
